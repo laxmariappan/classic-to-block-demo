@@ -1,5 +1,17 @@
 /*
 Theme Name: Block Demo
-Description: Block theme equivalent of Classic Demo
+Description: Block theme equivalent of Classic Demo. Teaching resource for the "From Classic to Block Theme" course.
 Version: 1.0
+Author: Lax Mariappan
+Text Domain: block-demo
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Requires PHP: 7.4
+Tested up to: 6.7
+Tags: blog, full-site-editing, block-patterns, block-styles
+
+Copyright 2025 Lax Mariappan
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation, either version 2 of the License, or any later version.
 */
